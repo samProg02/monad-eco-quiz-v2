@@ -3,91 +3,74 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Monad ecosystem Knowledge Quiz</title>
+    <title>Monad Ecosystem Quiz</title>
     <link rel="icon" type="image/png" href="monad.png" />
     <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <div class="container">
-      <!-- Animated Background -->
-      <div class="bg-animation">
-        <div class="floating-orb orb1"></div>
-        <div class="floating-orb orb2"></div>
-        <div class="floating-orb orb3"></div>
-        <div class="floating-orb orb4"></div>
-      </div>
+    <!-- Floating decorative elements -->
+    <div class="floating-element">🔮</div>
+    <div class="floating-element">⚡</div>
+    <div class="floating-element">🚀</div>
+    <div class="floating-element">💎</div>
 
+    <div class="container">
       <!-- Welcome Screen -->
-      <div class="welcome-screen" id="welcomeScreen">
-        <h1>MONAD ECOSYSTEM QUIZ</h1>
-        <p class="subtitle">Test your knowledge of the Monad ecosystem</p>
-        <button class="enter-btn" onclick="startQuiz()">
-          TEST YOUR ECOSYSTEM KNOWLEDGE
-        </button>
+      <div class="card" id="welcomeScreen">
+        <h1>🔮 Monad Ecosystem Quiz</h1>
+        <p style="font-size: 1.3rem; margin-bottom: 2rem; opacity: 0.8">
+          Test your knowledge of the revolutionary Monad blockchain ecosystem
+        </p>
+        <button class="btn" onclick="startQuiz()">🚀 Start Quiz</button>
       </div>
 
       <!-- Quiz Screen -->
-      <div class="quiz-screen" id="quizScreen">
+      <div class="card hidden" id="quizScreen">
         <div class="quiz-header">
-          <div class="question-counter" id="questionCounter">
-            Question 1 of ...
+          <div class="timer" id="timer">15</div>
+          <div class="progress-container">
+            <div id="progressBar"></div>
           </div>
-          <div class="timer" id="timer">5</div>
+          <div class="question-counter" id="questionCounter"></div>
         </div>
-        <div class="question-text" id="questionText"></div>
-        <div class="options" id="optionsContainer"></div>
-
-        <!-- Developer Credit -->
-        <div class="developer-credit">
-          <a
-            href="https://x.com/bolarindesamso1"
-            target="_blank"
-            class="follow-dev-btn"
-          >
-            Follow the Dev
-          </a>
-        </div>
-      </div>
-
-      <!-- Game Over Screen -->
-      <div class="game-over-screen" id="gameOverScreen">
-        <h2>GAME OVER</h2>
-        <p class="score-text" id="gameOverScore"></p>
-        <div class="action-buttons">
-          <div class="action-buttons-arrangement">
-            <button class="restart-btn" onclick="restartQuiz()">
-              Play Again
-            </button>
-            <a href="#" class="tweet-btn" id="gameOverTweet" target="_blank"
-              >Tweet Your Score</a
-            >
-          </div>
-
-          <div class="screenshot-text">
-            PRO TIP!!! Screenshot your score and attach the picture to your
-            tweet for authentication
-          </div>
-        </div>
+        <h2 id="question"></h2>
+        <div id="options" class="options-container"></div>
       </div>
 
       <!-- Success Screen -->
-      <div class="success-screen" id="successScreen">
-        <h2>CONGRATULATIONS!</h2>
-        <p class="score-text">You're a top Monad expert! 🎉</p>
-        <p class="score-text" id="successScore"></p>
-        <div class="action-buttons">
-          <div class="action-buttons-arrangement">
-            <a href="#" class="tweet-btn" id="successTweet" target="_blank"
-              >Tweet Your Achievement</a
-            >
-          </div>
+      <div class="card hidden" id="successScreen">
+        <h2>🎉 Perfect Score! 🎉</h2>
+        <p
+          style="
+            font-size: 1.4rem;
+            color: #00ff7f;
+            text-shadow: 0 0 20px rgba(0, 255, 127, 0.5);
+          "
+        >
+          You are a true Monad Master! 🏆
+        </p>
+        <button class="btn" onclick="tweetResult(true)">
+          🐦 Tweet Achievement
+        </button>
+        <button class="btn" onclick="restartQuiz()">🔄 Restart</button>
+        <button class="btn" onclick="downloadScoreCard()">
+          📊 Download Scorecard
+        </button>
+      </div>
 
-          <div class="screenshot-text">
-            PRO TIP!!! Screenshot your score and attach the picture to your
-            tweet for authentication
-          </div>
-        </div>
-        <p class="comeback-text">Come back another time for more challenges!</p>
+      <!-- Game Over Screen -->
+      <div class="card hidden" id="gameOverScreen">
+        <h2>🎯 Quiz Completed!</h2>
+        <p id="resultText" style="font-size: 1.2rem; margin-bottom: 2rem"></p>
+        <button class="btn" onclick="tweetResult(false)">🐦 Tweet Score</button>
+        <button class="btn" onclick="restartQuiz()">🔄 Restart</button>
+        <button class="btn" onclick="downloadScoreCard()">
+          📊 Download Scorecard
+        </button>
       </div>
     </div>
 
