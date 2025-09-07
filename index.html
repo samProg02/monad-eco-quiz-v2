@@ -13,6 +13,13 @@
   </head>
   <body>
     <!-- Floating decorative elements -->
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" onclick="toggleTheme()">
+      <span id="theme-icon">🌙</span>
+      <span id="theme-text">Dark</span>
+    </button>
+
+    <!-- Floating decorative elements -->
     <div class="floating-element">🔮</div>
     <div class="floating-element">⚡</div>
     <div class="floating-element">🚀</div>
@@ -47,8 +54,8 @@
         <p
           style="
             font-size: 1.4rem;
-            color: #00ff7f;
-            text-shadow: 0 0 20px rgba(0, 255, 127, 0.5);
+            color: var(--success-border);
+            text-shadow: 0 0 20px var(--success-color);
           "
         >
           You are a true Monad Master! 🏆

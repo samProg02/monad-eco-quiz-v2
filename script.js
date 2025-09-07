@@ -346,6 +346,50 @@ const questions = [
     answer: "Monad Explorer",
   },
 ];
+function initializeTheme() {
+  const savedTheme = localStorage.getItem("theme");
+  const systemPreference = window.matchMedia("(prefers-color-scheme: light)")
+    .matches
+    ? "light"
+    : "dark";
+  const theme = savedTheme || systemPreference;
+
+  document.documentElement.setAttribute("data-theme", theme);
+  updateThemeToggle(theme);
+}
+
+function toggleTheme() {
+  const currentTheme = document.documentElement.getAttribute("data-theme");
+  const newTheme = currentTheme === "dark" ? "light" : "dark";
+
+  document.documentElement.setAttribute("data-theme", newTheme);
+  localStorage.setItem("theme", newTheme);
+  updateThemeToggle(newTheme);
+}
+
+function updateThemeToggle(theme) {
+  const icon = document.getElementById("theme-icon");
+  const text = document.getElementById("theme-text");
+
+  if (theme === "light") {
+    icon.textContent = "☀️";
+    text.textContent = "Light";
+  } else {
+    icon.textContent = "🌙";
+    text.textContent = "Dark";
+  }
+}
+
+// Listen for system theme changes
+window
+  .matchMedia("(prefers-color-scheme: light)")
+  .addEventListener("change", (e) => {
+    if (!localStorage.getItem("theme")) {
+      const theme = e.matches ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", theme);
+      updateThemeToggle(theme);
+    }
+  });
 
 let shuffledQuestions = [];
 let currentQuestionIndex = 0;

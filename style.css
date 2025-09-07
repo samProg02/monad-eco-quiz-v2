@@ -1,3 +1,64 @@
+/* CSS Variables for Theme Switching */
+:root {
+  --bg-primary: linear-gradient(135deg, #0a0014, #1a0033, #2d0066, #0a0014);
+  --bg-overlay: rgba(255, 255, 255, 0.05);
+  --bg-overlay-hover: rgba(138, 43, 226, 0.15);
+  --text-primary: #fff;
+  --text-secondary: #ccc;
+  --text-gradient: linear-gradient(135deg, #8a2be2, #ba55d3, #9370db);
+  --border-color: rgba(255, 255, 255, 0.1);
+  --border-color-hover: rgba(186, 85, 211, 0.5);
+  --shadow-color: rgba(0, 0, 0, 0.3);
+  --glow-color: rgba(138, 43, 226, 0.5);
+  --success-color: rgba(0, 255, 127, 0.2);
+  --success-border: #00ff7f;
+  --error-color: rgba(255, 69, 69, 0.2);
+  --error-border: #ff4545;
+  --timer-color: #ffcc00;
+  --particles-opacity: 0.3;
+}
+
+[data-theme="light"] {
+  --bg-primary: linear-gradient(135deg, #f0f4ff, #e6f2ff, #dde9ff, #f0f4ff);
+  --bg-overlay: rgba(138, 43, 226, 0.08);
+  --bg-overlay-hover: rgba(138, 43, 226, 0.15);
+  --text-primary: #2c2c54;
+  --text-secondary: #666;
+  --text-gradient: linear-gradient(135deg, #6a1b9a, #8e24aa, #7b1fa2);
+  --border-color: rgba(138, 43, 226, 0.2);
+  --border-color-hover: rgba(138, 43, 226, 0.6);
+  --shadow-color: rgba(138, 43, 226, 0.15);
+  --glow-color: rgba(138, 43, 226, 0.3);
+  --success-color: rgba(0, 200, 83, 0.15);
+  --success-border: #00c853;
+  --error-color: rgba(244, 67, 54, 0.15);
+  --error-border: #f44336;
+  --timer-color: #ff8f00;
+  --particles-opacity: 0.15;
+}
+
+/* Auto-detect system preference */
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg-primary: linear-gradient(135deg, #f0f4ff, #e6f2ff, #dde9ff, #f0f4ff);
+    --bg-overlay: rgba(138, 43, 226, 0.08);
+    --bg-overlay-hover: rgba(138, 43, 226, 0.15);
+    --text-primary: #2c2c54;
+    --text-secondary: #666;
+    --text-gradient: linear-gradient(135deg, #6a1b9a, #8e24aa, #7b1fa2);
+    --border-color: rgba(138, 43, 226, 0.2);
+    --border-color-hover: rgba(138, 43, 226, 0.6);
+    --shadow-color: rgba(138, 43, 226, 0.15);
+    --glow-color: rgba(138, 43, 226, 0.3);
+    --success-color: rgba(0, 200, 83, 0.15);
+    --success-border: #00c853;
+    --error-color: rgba(244, 67, 54, 0.15);
+    --error-border: #f44336;
+    --timer-color: #ff8f00;
+    --particles-opacity: 0.15;
+  }
+}
+
 /* Reset & Global */
 * {
   margin: 0;
@@ -7,10 +68,10 @@
 
 body {
   font-family: "Orbitron", sans-serif;
-  background: linear-gradient(135deg, #0a0014, #1a0033, #2d0066, #0a0014);
+  background: var(--bg-primary);
   background-size: 400% 400%;
   animation: gradientShift 15s ease infinite;
-  color: #fff;
+  color: var(--text-primary);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -18,6 +79,34 @@ body {
   padding: 1rem;
   overflow-x: hidden;
   position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+  position: fixed;
+  top: 2rem;
+  right: 2rem;
+  background: var(--bg-overlay);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--border-color);
+  border-radius: 50px;
+  padding: 0.5rem 1rem;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: "Orbitron", sans-serif;
+  font-weight: 600;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.theme-toggle:hover {
+  background: var(--bg-overlay-hover);
+  transform: scale(1.05);
+  box-shadow: 0 5px 20px var(--shadow-color);
 }
 
 /* Animated background particles */
@@ -36,7 +125,7 @@ body::before {
   background-repeat: repeat;
   background-size: 200px 100px;
   animation: particleFloat 20s linear infinite;
-  opacity: 0.3;
+  opacity: var(--particles-opacity);
   z-index: -1;
 }
 
@@ -74,20 +163,21 @@ body::before {
 
 /* Glassmorphism Cards */
 .card {
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--bg-overlay);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--border-color);
   border-radius: 25px;
   padding: 3rem 2.5rem;
   text-align: center;
-  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.3),
-    inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 0 60px rgba(138, 43, 226, 0.2);
+  box-shadow: 0 25px 45px var(--shadow-color),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 0 60px var(--glow-color);
   position: relative;
   overflow: hidden;
   transform: translateY(20px);
   opacity: 0;
   animation: slideUp 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  transition: all 0.3s ease;
 }
 
 .card::before {
@@ -100,7 +190,7 @@ body::before {
   background: linear-gradient(
     90deg,
     transparent,
-    rgba(255, 255, 255, 0.1),
+    rgba(138, 43, 226, 0.1),
     transparent
   );
   transition: left 0.5s;
@@ -124,21 +214,20 @@ body::before {
 /* Typography */
 h1,
 h2 {
-  background: linear-gradient(135deg, #8a2be2, #ba55d3, #9370db);
+  background: var(--text-gradient);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   font-weight: 900;
   letter-spacing: 2px;
   margin-bottom: 2rem;
-  text-shadow: 0 0 30px rgba(138, 43, 226, 0.5);
+  text-shadow: 0 0 30px var(--glow-color);
   animation: textGlow 3s ease-in-out infinite alternate;
 }
 
 h1 {
   font-size: 2.5rem;
 }
-
 h2 {
   font-size: 1.8rem;
 }
@@ -161,11 +250,11 @@ h2 {
     rgba(186, 85, 211, 0.3)
   );
   backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border: 1px solid var(--border-color);
   border-radius: 15px;
   padding: 1rem 2rem;
   margin: 0.8rem 0.5rem;
-  color: #fff;
+  color: var(--text-primary);
   font-size: 1.1rem;
   font-weight: 600;
   cursor: pointer;
@@ -174,6 +263,7 @@ h2 {
   overflow: hidden;
   text-transform: uppercase;
   letter-spacing: 1px;
+  text-decoration: none;
 }
 
 .btn::before {
@@ -186,7 +276,7 @@ h2 {
   background: linear-gradient(
     90deg,
     transparent,
-    rgba(255, 255, 255, 0.2),
+    rgba(138, 43, 226, 0.2),
     transparent
   );
   transition: left 0.6s;
@@ -194,13 +284,13 @@ h2 {
 
 .btn:hover {
   transform: translateY(-5px) scale(1.05);
-  box-shadow: 0 15px 35px rgba(138, 43, 226, 0.4),
-    0 0 40px rgba(186, 85, 211, 0.3);
+  box-shadow: 0 15px 35px var(--glow-color), 0 0 40px var(--glow-color);
   background: linear-gradient(
     135deg,
     rgba(138, 43, 226, 0.5),
     rgba(186, 85, 211, 0.5)
   );
+  border-color: var(--border-color-hover);
 }
 
 .btn:hover::before {
@@ -218,17 +308,17 @@ h2 {
   align-items: center;
   margin-bottom: 2.5rem;
   padding: 1.5rem;
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--bg-overlay);
   border-radius: 20px;
   backdrop-filter: blur(15px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--border-color);
 }
 
 .timer {
   font-size: 2rem;
   font-weight: 900;
-  color: #ffcc00;
-  text-shadow: 0 0 20px rgba(255, 204, 0, 0.8);
+  color: var(--timer-color);
+  text-shadow: 0 0 20px var(--timer-color);
   animation: timerPulse 1s ease-in-out infinite;
   min-width: 60px;
 }
@@ -247,17 +337,17 @@ h2 {
   flex: 1;
   height: 20px;
   margin: 0 2rem;
-  background: rgba(255, 255, 255, 0.1);
+  background: var(--bg-overlay);
   border-radius: 25px;
   overflow: hidden;
   position: relative;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border: 1px solid var(--border-color);
 }
 
 #progressBar {
   height: 100%;
   width: 0%;
-  background: linear-gradient(90deg, #8a2be2, #ba55d3, #9370db);
+  background: var(--text-gradient);
   transition: width 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
   border-radius: 25px;
   position: relative;
@@ -291,9 +381,9 @@ h2 {
 
 .question-counter {
   font-size: 1.1rem;
-  color: #ccc;
+  color: var(--text-secondary);
   font-weight: 600;
-  text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+  text-shadow: 0 0 10px var(--glow-color);
   min-width: 80px;
 }
 
@@ -304,11 +394,12 @@ h2 {
   margin-bottom: 2rem;
   padding: 2rem;
   border-radius: 20px;
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--border-color);
   backdrop-filter: blur(10px);
+  /* background: var(--bg-overlay); */
   animation: questionFloat 4s ease-in-out infinite;
-  z-index: 100000;
   position: relative;
+  color: var(--text-primary);
 }
 
 @keyframes questionFloat {
@@ -330,12 +421,12 @@ h2 {
 }
 
 .option-btn {
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--bg-overlay);
   backdrop-filter: blur(15px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--border-color);
   border-radius: 15px;
   padding: 1.5rem;
-  color: #fff;
+  color: var(--text-primary);
   cursor: pointer;
   transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
   position: relative;
@@ -363,9 +454,9 @@ h2 {
 
 .option-btn:hover {
   transform: translateX(10px) scale(1.02);
-  background: rgba(138, 43, 226, 0.15);
-  border-color: rgba(186, 85, 211, 0.5);
-  box-shadow: 0 10px 30px rgba(138, 43, 226, 0.2);
+  background: var(--bg-overlay-hover);
+  border-color: var(--border-color-hover);
+  box-shadow: 0 10px 30px var(--shadow-color);
 }
 
 .option-btn:hover::before {
@@ -373,18 +464,16 @@ h2 {
 }
 
 .option-btn.correct {
-  background: rgba(0, 255, 127, 0.2) !important;
-  border: 2px solid #00ff7f !important;
-  box-shadow: 0 0 30px rgba(0, 255, 127, 0.4),
-    inset 0 0 20px rgba(0, 255, 127, 0.1) !important;
+  background: var(--success-color) !important;
+  border: 2px solid var(--success-border) !important;
+  box-shadow: 0 0 30px var(--success-color), inset 0 0 20px var(--success-color) !important;
   animation: correctPulse 0.6s ease-in-out;
 }
 
 .option-btn.incorrect {
-  background: rgba(255, 69, 69, 0.2) !important;
-  border: 2px solid #ff4545 !important;
-  box-shadow: 0 0 30px rgba(255, 69, 69, 0.4),
-    inset 0 0 20px rgba(255, 69, 69, 0.1) !important;
+  background: var(--error-color) !important;
+  border: 2px solid var(--error-border) !important;
+  box-shadow: 0 0 30px var(--error-color), inset 0 0 20px var(--error-color) !important;
   animation: incorrectShake 0.6s ease-in-out;
 }
 
@@ -417,6 +506,7 @@ h2 {
   line-height: 1.6;
   margin-bottom: 2rem;
   opacity: 0.9;
+  color: var(--text-primary);
 }
 
 /* Floating elements */
@@ -425,6 +515,12 @@ h2 {
   pointer-events: none;
   opacity: 0.1;
   animation: float 6s ease-in-out infinite;
+  filter: hue-rotate(var(--hue-shift, 0deg));
+}
+
+[data-theme="light"] .floating-element {
+  opacity: 0.08;
+  --hue-shift: 180deg;
 }
 
 .floating-element:nth-child(1) {
@@ -463,6 +559,13 @@ h2 {
 
 /* Responsive */
 @media (max-width: 768px) {
+  .theme-toggle {
+    top: 1rem;
+    right: 1rem;
+    font-size: 0.9rem;
+    padding: 0.4rem 0.8rem;
+  }
+
   .card {
     padding: 2rem 1.5rem;
   }
@@ -470,7 +573,6 @@ h2 {
   h1 {
     font-size: 2rem;
   }
-
   h2 {
     font-size: 1.5rem;
   }
