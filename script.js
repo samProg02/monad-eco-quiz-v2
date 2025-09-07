@@ -10,489 +10,6 @@ const questions = [
     options: ["Solidity", "Rust", "Go", "Python"],
     answer: "Solidity",
   },
-  // {
-  //   question: "What consensus does Monad use?",
-  //   options: ["Proof of Work", "Proof of Stake", "Delegated PoS", "Hybrid"],
-  //   answer: "Proof of Stake",
-  // },
-  // {
-  //   question: "What is Monad's block time target?",
-  //   options: ["1s", "2s", "400ms", "500ms"],
-  //   answer: "200ms",
-  // },
-  // {
-  //   question: "Which is not part of the founder?",
-  //   options: ["Benja", "Keone", "James", "Eunice"],
-  //   answer: "Benja",
-  // },
-  // {
-  //   question: "Which NFT made it to the Monad founder residency?",
-  //   options: ["Chog", "SLMND", "Mongang", "Chogstarr"],
-  //   answer: "Chog",
-  // },
-  // {
-  //   question: "Who is the founder of Mondana Baddies?",
-  //   options: ["Medusa", "OrpheuzKaze", "Dreiki", "Clawnad"],
-  //   answer: "Medusa",
-  // },
-  // {
-  //   question: "Who is the founder of Mongang?",
-  //   options: ["Drieki", "Emil", "Tequila", "Frost"],
-  //   answer: "Emil",
-  // },
-  // {
-  //   question: "Which of the following is not a memecoin platform on Monad?",
-  //   options: ["Flap", "Naddotfun", "Cult", "Crystal Exchange"],
-  //   answer: "Crystal Exchange",
-  // },
-  // {
-  //   question: "What is the color of Monad?",
-  //   options: ["Green", "Blue", "Purple", "White"],
-  //   answer: "Purple",
-  // },
-  // {
-  //   question: "Who is the founder of Monadverse?",
-  //   options: ["Emil", "Berzan", "Keone", "Clawnad"],
-  //   answer: "Clawnad",
-  // },
-  // {
-  //   question:
-  //     "Which of the following is the social media betting app on Monad?",
-  //   options: ["Monorail", "Kuru exchange", "Kizzy", "Narrative"],
-  //   answer: "Kizzy",
-  // },
-  // {
-  //   question: "Which of the following is not a monanimal?",
-  //   options: ["Moyaki", "Salmonad", "Momo", "Chog"],
-  //   answer: "Momo",
-  // },
-  // {
-  //   question: "Who is the founder of Chog?",
-  //   options: ["Crexsol", "Aarij", "Benja", "Medusa"],
-  //   answer: "Benja",
-  // },
-  // {
-  //   question: "When did Monad testnet start?",
-  //   options: ["February 19", "February 14", "February 15", "February 10"],
-  //   answer: "February 19",
-  // },
-  // {
-  //   question: "Where is the Monad HQ located?",
-  //   options: ["Malaysia", "USA", "Vietnam", "Singapore"],
-  //   answer: "USA",
-  // },
-  // {
-  //   question: "Who is the CM for Narrative on Monad?",
-  //   options: ["G-Van", "Smol", "Kingloui", "OrpheuzKaze"],
-  //   answer: "Kingloui",
-  // },
-  // {
-  //   question: "When did CMC say Monad is going to launch?",
-  //   options: ["Sept 17", "Sept 29", "Sept 20", "Sept 25"],
-  //   answer: "Sept 29",
-  // },
-  // {
-  //   question: "Who is the popular Chogstarr artist?",
-  //   options: ["Tonyy", "Gleader", "Dreiki", "Puresoul"],
-  //   answer: "Tonyy",
-  // },
-  // {
-  //   question: "What's the popular greetin word in the monad community?",
-  //   options: ["Gmonad", "GSLMND", "Gchog", "Gmongang"],
-  //   answer: "Gmonad",
-  // },
-  // {
-  //   question: "How many is the Rayvo OGs?",
-  //   options: ["400", "310", "321", "117"],
-  //   answer: "321",
-  // },
-  // {
-  //   question: "Who is known as the king of shitposting on Monad?",
-  //   options: ["Benja", "Dreiki", "Smol", "Leys Bobr"],
-  //   answer: "Benja",
-  // },
-  // {
-  //   question:
-  //     "Which of the following community airdropped Monad early believers?",
-  //   options: ["Succinct", "Union", "Wormhole", "Caldera"],
-  //   answer: "Wormhole",
-  // },
-  // {
-  //   question: "What's the name of Keone's dog?",
-  //   options: ["Benja", "Anago", "Jack", "Rex"],
-  //   answer: "Anago",
-  // },
-  // {
-  //   question:
-  //     "Which NFT project launched the first Open edition NFT on testnet?",
-  //   options: ["Chogstarr", "Spiky", "Overnads", "Chog"],
-  //   answer: "Chogstarr",
-  // },
-  // {
-  //   question: "Which of this is not an LST on Monad?",
-  //   options: ["Apriori", "Fastlane", "Magma", "Monorail"],
-  //   answer: "Monorail",
-  // },
-  // {
-  //   question: "What is the liquid token when you stake on Kintsu?",
-  //   options: ["gmon", "smon", "kmon", "aprmon"],
-  //   answer: "smon",
-  // },
-  // {
-  //   question: "What is the liquid token when you stake on Magma?",
-  //   options: ["gmon", "smon", "aprmon", "shmon"],
-  //   answer: "gmon",
-  // },
-  // {
-  //   question: "What is the liquid token when you stake on Fastlane?",
-  //   options: ["gmon", "smon", "aprmon", "shmon"],
-  //   answer: "shmon",
-  // },
-  // {
-  //   question: "What is the liquid token when you stake on apriori?",
-  //   options: ["gmon", "smon", "aprmon", "shmon"],
-  //   answer: "aprmon",
-  // },
-  // {
-  //   question: "Which of the following is a sport betting dApp on Monad",
-  //   options: ["Levr", "Kizzy", "Opinion Labs", "Narrative"],
-  //   answer: "Levr",
-  // },
-  // {
-  //   question: "Which of the following NFTs is a pixel art",
-  //   options: ["Spiky", "Chogstarr", "Mondana Baddies", "Chog"],
-  //   answer: "Spiky",
-  // },
-  // {
-  //   question: "Which NFT art represents all the Monanimals",
-  //   options: ["Monadian", "Monad momas", "Monadverse", "Monbois"],
-  //   answer: "Monadverse",
-  // },
-  // {
-  //   question: "What is Rayvo building?",
-  //   options: ["Software", "AI glasses", "Adult content site", "NFT"],
-  //   answer: "AI glasses",
-  // },
-  // {
-  //   question: "Which of the following is a game building on monad",
-  //   options: ["Lumiterra", "FC26", "GTA VI", "Sparkball"],
-  //   answer: "Lumiterra",
-  // },
-  // {
-  //   question: "Who is the founder of 10k NFT",
-  //   options: ["Clawnad", "Puresoul", "Tequila", "Keone"],
-  //   answer: "Puresoul",
-  // },
-  // {
-  //   question: "What is g-van building",
-  //   options: ["Perpl", "Kizzy", "Narrative", "Composite Labs"],
-  //   answer: "Perpl",
-  // },
-  // {
-  //   question: "Who among the 1k nads did Keone refer to as a chef?",
-  //   options: ["Cheese", "Cozy", "Mav", "Berzan"],
-  //   answer: "Cheese",
-  // },
-  // {
-  //   question: "How many nads receive the Monad 1 million nads SBT",
-  //   options: ["100k+", "600k+", "1 million+", "50"],
-  //   answer: "600k+",
-  // },
-  // {
-  //   question: "Which NFT marketplace is solely building on Monad",
-  //   options: ["Kingdomly", "Opensea", "Poply", "Magic Eden"],
-  //   answer: "Poply",
-  // },
-  // {
-  //   question: "Who is the founder of Chogstarr",
-  //   options: ["Benja", "Tequila", "Medusa", "KB"],
-  //   answer: "Tequila",
-  // },
-  // {
-  //   question: "Who is the founder of Kuru",
-  //   options: ["Smol", "Dreiki", "Fravashi", "KB"],
-  //   answer: "Fravashi",
-  // },
-  // {
-  //   question: "Who is the NFT lead on the Monad team",
-  //   options: ["Benja", "Clawnad", "Karma", "Kingloui"],
-  //   answer: "Karma",
-  // },
-  // {
-  //   question: "On what day of the week is Monad Shark Tank held?",
-  //   options: ["Monday", "Tuesday", "Wednesday", "Friday"],
-  //   answer: "Tuesday",
-  // },
-  // {
-  //   question: "Who is the founder of La Mouch NFT",
-  //   options: ["Physe", "Clawnad", "Gleader", "Kingloui"],
-  //   answer: "Gleader",
-  // },
-  // {
-  //   question: "Who is the founder of Overnads?",
-  //   options: ["Physe", "Tequila", "Karma", "Keone"],
-  //   answer: "Physe",
-  // },
-  // {
-  //   question: "Who is the founder of Chewy?",
-  //   options: ["Leonardo", "Physe", "Smol", "Kaiz"],
-  //   answer: "Kaiz",
-  // },
-  // {
-  //   question: "Who is the founder of Retards?",
-  //   options: ["Physe", "Dreiki", "Leys Bobr", "Keone"],
-  //   answer: "Dreiki",
-  // },
-  // {
-  //   question: "Who created the Shark Tank?",
-  //   options: ["Mike", "Eunice", "John", "Cryptunez"],
-  //   answer: "Mike",
-  // },
-  // {
-  //   question:
-  //     "Who's doing countdown of not cutting his hair till Kizzy is on mainnet?",
-  //   options: ["Crex", "Leonardo", "Benja", "Smol"],
-  //   answer: "Crex",
-  // },
-  // {
-  //   question: "Who's doing countdown of no sex till mainnet?",
-  //   options: ["Crex", "Leonardo", "Benja", "Puresoul"],
-  //   answer: "Puresoul",
-  // },
-  // {
-  //   question: "Which of the following is not a defi dApp on Monad?",
-  //   options: ["Monorail", "Kuru", "Poply", "Crystal Exchnage"],
-  //   answer: "Poply",
-  // },
-  // {
-  //   question: "What is the name of the Lumiterra campaign on Monad?",
-  //   options: ["Lumi fire", "Lumonad", "Lumimon", "Luminad"],
-  //   answer: "Lumonad",
-  // },
-  // {
-  //   question:
-  //     "Which of the dApp has it own official fantasy premier league competition?",
-  //   options: ["Composite", "Perpl", "Kizzy", "Enjoyoors"],
-  //   answer: "Perpl",
-  // },
-  // {
-  //   question: "Which of the following dApp rewards pokemon for staking assets?",
-  //   options: ["Magma", "Apriori", "Enjoyoor", "Kuru"],
-  //   answer: "Enjoyoor",
-  // },
-  // {
-  //   question: "Which of the following dApp gives a monster trait?",
-  //   options: ["Kuru", "Kizzy", "Hashflow", "Naddotfun"],
-  //   answer: "Kuru",
-  // },
-  // {
-  //   question:
-  //     "Which of the following memecoin platform rewards Top 1k diamond hands?",
-  //   options: ["Flap", "Cult", "XL", "Naddotfun"],
-  //   answer: "Cult",
-  // },
-  // {
-  //   question:
-  //     "Which of the following is not a perp trading platform building on Monad?",
-  //   options: ["Pingu", "Perpl", "Drake", "Kuru"],
-  //   answer: "Kuru",
-  // },
-  // {
-  //   question:
-  //     "Which of the following chain has direct compatibility with monad?",
-  //   options: ["Bitcoin", "Sui", "Babylon", "Ethereum"],
-  //   answer: "Ethereum",
-  // },
-  // {
-  //   question: "How many TPS did Monad upgrade to on the testnet-2?",
-  //   options: ["11k", "12k", "13k", "17k"],
-  //   answer: "17k",
-  // },
-  // {
-  //   question: "Who's the payment lead on Monad?",
-  //   options: ["Pareen", "Bekind", "Cryptunez", "Mike"],
-  //   answer: "Pareen",
-  // },
-  // {
-  //   question: "Founder of Monadian?",
-  //   options: ["Leys BObr", "Eden", "Leonardo", "Sapphire"],
-  //   answer: "Eden",
-  // },
-  // {
-  //   question: "How many validators in testnet-2?",
-  //   options: ["100", "99", "161", "150"],
-  //   answer: "161",
-  // },
-  // {
-  //   question: "How many cities are the validators of testnet-2 in?",
-  //   options: ["50", "64", "20", "70"],
-  //   answer: "64",
-  // },
-  // {
-  //   question: "How many countries are the validators of testnet-2 in?",
-  //   options: ["33", "34", "17", "20"],
-  //   answer: "33",
-  // },
-  // {
-  //   question: "What's testnet-2 official website?",
-  //   options: ["monad.xyz", "gmonad.xyz", "gmonads.com", "monads.com"],
-  //   answer: "gmonads.com",
-  // },
-  // {
-  //   question: "What's the reward currency on Kizzy?",
-  //   options: ["Naira", "Purple K", "USDT", "$MON"],
-  //   answer: "Purple K",
-  // },
-  // {
-  //   question: "Who composed the Chogstarr Song?",
-  //   options: ["Drake", "Preballin", "BadboyFoxy", "Dreiki"],
-  //   answer: "BadboyFoxy",
-  // },
-  // {
-  //   question: "How many people received the Monad card at first?",
-  //   options: ["2500", "5000", "1000", "3000"],
-  //   answer: "5000",
-  // },
-  // {
-  //   question: "Who uses Rubik cube to imitate NFTs on Monad?",
-  //   options: ["Da Gabriel", "Adeleke", "Ipadee", "Cheese"],
-  //   answer: "Da Gabriel",
-  // },
-  // {
-  //   question: "Who is the leader of Kizzy cult?",
-  //   options: ["Da Gabriel", "Adeleke", "Ipadee", "Cheese"],
-  //   answer: "Ipadee",
-  // },
-  // {
-  //   question: "Which wallet supports Monad from day one?",
-  //   options: ["OKX wallet", "Rabby", "Phantom", "Metamask"],
-  //   answer: "Phantom",
-  // },
-  //  {
-  //   question: "Who Temu'd the Retard NFTs?",
-  //   options: ["Gleader", "Bigchog", "Berzan", "Crypto Mike"],
-  //   answer: "Gleader",
-  // },
-  // {
-  //   question: "Who built NFT Temple?",
-  //   options: ["Bigchog", "Gleader", "Berzan", "Open Danny"],
-  //   answer: "Bigchog",
-  // },
-  // {
-  //   question: "Who drops Community NFTs to nads the most?",
-  //   options: ["Berzan", "Gleader", "Bigchog", "KB"],
-  //   answer: "Berzan",
-  // },
-  // {
-  //   question: "What is the chain ID of the Monad testnet?",
-  //   options: ["10143", "10142", "10144", "10141"],
-  //   answer: "10143",
-  // },
-  // {
-  //   question: "What is the chain ID of the Monad mainnet?",
-  //   options: ["143", "142", "144", "141"],
-  //   answer: "143",
-  // }
-  // {
-  //   question: "Which of these Monad NFT projects is picked for monad residency?",
-  //   options: ["Chogstarr", "Chog", "Spiky", "La mouch"],
-  //   answer: "Chog",
-  // },
-  // {
-  //   question: "When was Monad's first YouTube video released?",
-  //   options: ["July 15", "July 12", "June 15", "August 1"],
-  //   answer: "July 15",
-  // },
-  // {
-  //   question: "When did Monad change its X handle from monad_xyz to Monad?",
-  //   options: ["July 15", "July 10", "June 20", "August 1"],
-  //   answer: "July 15",
-  // },
-  // {
-  //   question: "What is the max smart contract size on Monad?",
-  //   options: ["128kb", "64kb", "256kb", "512kb"],
-  //   answer: "128kb",
-  // },
-  // {
-  //   question: "How many dApps out of 246 dApps are native to Monad only while the rest are multi-chain?",
-  //   options: ["54 dApps", "42 dApps", "68 dApps", "39 dApps"],
-  //   answer: "54 dApps",
-  // },
-  // {
-  //   question: "What TPS did Monad peak at on Day 1 of testnet?",
-  //   options: ["5000", "3500", "7500", "4200"],
-  //   answer: "5000",
-  // },
-  // {
-  //   question: "When was Nigeria Kizzy Community launched?",
-  //   options: ["June 9", "June 15", "May 25", "July 1"],
-  //   answer: "June 9",
-  // },
-  // {
-  //   question: "When did Kizzy introduce the new game mode SPREADS?",
-  //   options: ["May 26", "May 20", "June 1", "May 15"],
-  //   answer: "May 26",
-  // },
-  // {
-  //   question: "Who won the Monad Games where 5 degens competed for $5k worth of testnet Mon?",
-  //   options: ["Open Danny", "KB", "Intern", "Crypto Mike"],
-  //   answer: "Open Danny",
-  // },
-  // {
-  //   question: "When did Monad announce 'break the testnet'?",
-  //   options: ["March 9", "March 15", "February 28", "March 20"],
-  //   answer: "March 9",
-  // },
-  // {
-  //   question: "When did Monad Games premiere?",
-  //   options: ["April 10", "April 15", "March 25", "April 5"],
-  //   answer: "April 10",
-  // },
-  // {
-  //   question: "When was 34,000+ non-transferable, valueless soulbound NFT sent out to commemorate participation in the Monad Games Testnet Cipher Challenge?",
-  //   options: ["April 14", "April 20", "April 8", "April 25"],
-  //   answer: "April 14",
-  // },
-  // {
-  //   question: "When was the first episode of 'Monad In The Morning' series by The Pipeline released?",
-  //   options: ["February 20", "February 15", "March 1", "February 25"],
-  //   answer: "February 20",
-  // },
-  // {
-  //   question: "When did Monad distribute 600k+ soulbound NFTs to commemorate Monad hitting 1M followers on X?",
-  //   options: ["March 30", "April 1", "March 25", "April 5"],
-  //   answer: "March 30",
-  // },
-  // {
-  //   question: "What is the block time on Monad?",
-  //   options: ["0.5 seconds", "1 second", "2 seconds", "0.25 seconds"],
-  //   answer: "0.5 seconds",
-  // },
-  // {
-  //   question: "When did Monad Telegram OG group kick off?",
-  //   options: ["April 2023", "March 2023", "May 2023", "June 2023"],
-  //   answer: "April 2023",
-  // },
-  // {
-  //   question: "When was Monad official YouTube channel created?",
-  //   options: ["July 12", "July 15", "July 10", "July 20"],
-  //   answer: "July 12",
-  // },
-  // {
-  //   question: "When did MonadBFT (fast fault tolerant consensus) go live on Monad testnet-2?",
-  //   options: ["July 29", "July 25", "August 1", "July 20"],
-  //   answer: "July 29",
-  // },
-  // {
-  //   question: "When did OKX launch Monad Ecosystem Hub featuring dApps building on Monad testnet?",
-  //   options: ["May 22", "May 20", "May 25", "May 30"],
-  //   answer: "May 22",
-  // },
-  // {
-  //   question: "When did Monad launch their Discord server?",
-  //   options: ["October 2022", "September 2022", "November 2022", "December 2022"],
-  //   answer: "October 2022",
-  // },
 
   {
     question: "Kuru is a fully __________ exchange built on Monad?",
@@ -598,16 +115,16 @@ const questions = [
     question: "Nostra Finance is building…",
     options: [
       "An NFT marketplace",
-      "A lending & borrowing platform",
+      "A lending & borrowing protocol",
       "A DEX aggregator",
       "An AI protocol",
     ],
-    answer: "A lending & borrowing platform",
+    answer: "A lending & borrowing protocol",
   },
   {
     question: "What is the block time on Monad?",
-    options: ["1 second", "2 seconds", "0.5 seconds", "5 seconds"],
-    answer: "0.5 seconds",
+    options: ["1 second", "2 seconds", "0.7 seconds", "5 seconds"],
+    answer: "1 second",
   },
   {
     question: "When did Monad launch their Discord server?",
@@ -627,7 +144,7 @@ const questions = [
   {
     question:
       "Which of the following is a real-time application layer of the internet?",
-    options: ["OpenSea", "Multisynq", "MetaMask", "Uniswap"],
+    options: ["Narrative", "Multisynq", "Kizzy", "Fortytwo network"],
     answer: "Multisynq",
   },
   {
@@ -797,6 +314,37 @@ const questions = [
     ],
     answer: "An EVM compatible L1 blockchain",
   },
+  {
+    question: "What is the two mode Cult.trade is trying to implement?",
+    options: [
+      "Permission and permissionless",
+      "Long and short",
+      "Spot and Perp trading",
+      "Anago and Mongang",
+    ],
+    answer: "Permission and permissionless",
+  },
+  {
+    question: "What's the meme platform owned by Monorail?",
+    options: ["Cult.trade", "Naddotfun", "Flap", "Memerail"],
+    answer: "Memerail",
+  },
+  {
+    question:
+      "How many percent is GMONAD memecoin is airdropping to top 2k holders by mainnet?",
+    options: ["10%", "20%", "30%", "35%"],
+    answer: "30%",
+  },
+  {
+    question: "Which tool is used to check only KOL wallet infos on Monad?",
+    options: ["Nadscan", "Monvision", "Nadvision", "Etherscan"],
+    answer: "Nadscan",
+  },
+  {
+    question: "Which tool is used to check your wallet infos on Monad?",
+    options: ["Nadscan", "Monad Explorer", "Nadvision", "Etherscan"],
+    answer: "Monad Explorer",
+  },
 ];
 
 let shuffledQuestions = [];
@@ -916,17 +464,41 @@ function selectAnswer(selectedOption) {
   }, 2000);
 }
 
+function getBadge(percentage) {
+  if (percentage === 100) {
+    return { text: "🏆 MONAD MASTER 🏆", color: "#00ff00" };
+  } else if (percentage >= 80) {
+    return { text: "🚀 ECOSYSTEM EXPERT 🚀", color: "#ffff00" };
+  } else if (percentage >= 60) {
+    return { text: "📚 COMMUNITY LEARNER 📚", color: "#ffa500" };
+  } else {
+    return { text: "🔄 KEEP BUILDING 🔄", color: "#ff3333" };
+  }
+}
+
 function endQuiz() {
   isQuizActive = false;
   document.getElementById("quizScreen").classList.add("hidden");
 
+  const percentage = Math.round(
+    (correctAnswers / shuffledQuestions.length) * 100
+  );
+  const badge = getBadge(percentage);
+
   if (correctAnswers === shuffledQuestions.length) {
     document.getElementById("successScreen").classList.remove("hidden");
+    document.getElementById(
+      "successScreen"
+    ).innerHTML += `<p style="color:${badge.color}; font-size:20px;">${badge.text}</p>`;
   } else {
     document.getElementById("gameOverScreen").classList.remove("hidden");
     document.getElementById(
       "resultText"
     ).textContent = `You got ${correctAnswers} correct and ${wrongAnswers} wrong. Total points: ${points}`;
+    document.getElementById(
+      "resultText"
+    ).innerHTML = `You got ${correctAnswers} correct and ${wrongAnswers} wrong. Total points: ${points}<br>
+       <span style="color:${badge.color}; font-size:20px;">${badge.text}</span>`;
   }
 }
 
@@ -938,8 +510,8 @@ function restartQuiz() {
 
 function tweetResult(perfect) {
   let text = perfect
-    ? "I just scored a perfect 100% on the Monad Ecosystem Quiz by @bolarindesamso1. \nYou can take yours now at monad-eco-quiz.netlify.app 🚀🔥"
-    : `I scored ${points} points on the Monad Ecosystem Quiz! by @bolarindesamso1. \nYou can take yours now at monad-eco-quiz.netlify.app 🚀`;
+    ? "I just scored a perfect 100% on the Monad Ecosystem Quiz by @bolarindesamso1. \nYou can take yours now at monad-eco-quiz-v2.netlify.app 🚀🔥"
+    : `I scored ${points} points on the Monad Ecosystem Quiz! by @bolarindesamso1. \nYou can take yours now at monad-eco-quiz-v2.netlify.app 🚀`;
   let url = "https://twitter.com/intent/tweet?text=" + encodeURIComponent(text);
   window.open(url, "_blank");
 }
